@@ -1,0 +1,266 @@
+[
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket år udkom John Mayers debutalbum Room for Squares?",
+		"svar": [
+			"1999",
+			"2001",
+			"2004"
+		],
+		"rigtigt": 1,
+		"forklaring": "Room for Squares udkom i 2001."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken guitarist nævner John Mayer som sit store forbillede fra barndommen?",
+		"svar": [
+			"Stevie Ray Vaughan",
+			"Slash",
+			"Eddie Van Halen"
+		],
+		"rigtigt": 0,
+		"forklaring": "Han blev grebet af blues, da han hørte Stevie Ray Vaughan."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken sang gav John Mayer hans første Grammy?",
+		"svar": [
+			"Gravity",
+			"Daughters",
+			"Your Body Is a Wonderland"
+		],
+		"rigtigt": 2,
+		"forklaring": "Your Body Is a Wonderland gav ham en Grammy i 2003."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "I hvilken amerikansk delstat er John Mayer født?",
+		"svar": [
+			"Texas",
+			"Connecticut",
+			"Californien"
+		],
+		"rigtigt": 1,
+		"forklaring": "Han er født i Bridgeport, Connecticut."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket år er John Mayer født?",
+		"svar": [
+			"1977",
+			"1982",
+			"1971"
+		],
+		"rigtigt": 0,
+		"forklaring": "Han er født den 16. oktober 1977."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken sang vandt en Grammy som Song of the Year i 2005?",
+		"svar": [
+			"Daughters",
+			"Clarity",
+			"No Such Thing"
+		],
+		"rigtigt": 0,
+		"forklaring": "Daughters vandt Song of the Year ved Grammy-uddelingen i 2005."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken musikskole i Boston gik John Mayer kortvarigt på?",
+		"svar": [
+			"Juilliard",
+			"Berklee College of Music",
+			"Musicians Institute"
+		],
+		"rigtigt": 1,
+		"forklaring": "Han gik på Berklee College of Music, før han flyttede til Atlanta."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvad hedder John Mayers EP fra 1999?",
+		"svar": [
+			"Inside Wants Out",
+			"Battle Studies",
+			"Any Given Thursday"
+		],
+		"rigtigt": 0,
+		"forklaring": "Inside Wants Out udkom i 1999, før debutalbummet."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvem spiller sammen med John Mayer i John Mayer Trio?",
+		"svar": [
+			"Steve Jordan og Pino Palladino",
+			"Questlove og Marcus Miller",
+			"Dave Grohl og Flea"
+		],
+		"rigtigt": 0,
+		"forklaring": "Trioen består af John Mayer, trommeslager Steve Jordan og bassist Pino Palladino."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvad hedder John Mayer Trios livealbum fra 2005?",
+		"svar": [
+			"Go!",
+			"Try!",
+			"Play!"
+		],
+		"rigtigt": 1,
+		"forklaring": "Livealbummet Try! udkom i 2005."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "På hvilket album finder man Gravity og Waiting on the World to Change?",
+		"svar": [
+			"Heavier Things",
+			"Continuum",
+			"Born and Raised"
+		],
+		"rigtigt": 1,
+		"forklaring": "Begge sange er på Continuum fra 2006."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket album udgav John Mayer i 2003?",
+		"svar": [
+			"Heavier Things",
+			"Paradise Valley",
+			"Sob Rock"
+		],
+		"rigtigt": 0,
+		"forklaring": "Heavier Things udkom i 2003 og indeholder blandt andet Daughters."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvem har oprindeligt skrevet og indspillet Free Fallin', som John Mayer er kendt for at spille live?",
+		"svar": [
+			"Bruce Springsteen",
+			"Tom Petty",
+			"Neil Young"
+		],
+		"rigtigt": 1,
+		"forklaring": "Free Fallin' er en Tom Petty-sang fra 1989."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvad hedder John Mayers livealbum og koncertfilm fra 2008, optaget i Los Angeles?",
+		"svar": [
+			"Where the Light Is",
+			"As/Is",
+			"Any Given Thursday"
+		],
+		"rigtigt": 0,
+		"forklaring": "Where the Light Is: John Mayer Live in Los Angeles udkom i 2008."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Til hvilken film skrev John Mayer sangen Say?",
+		"svar": [
+			"Cars",
+			"The Bucket List",
+			"Forrest Gump"
+		],
+		"rigtigt": 1,
+		"forklaring": "Say blev skrevet til filmen The Bucket List."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken sanger medvirker på Half of My Heart fra albummet Battle Studies?",
+		"svar": [
+			"Taylor Swift",
+			"Sheryl Crow",
+			"Alicia Keys"
+		],
+		"rigtigt": 0,
+		"forklaring": "Taylor Swift synger med på Half of My Heart fra 2009."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket album udgav John Mayer i 2012?",
+		"svar": [
+			"Born and Raised",
+			"Continuum",
+			"The Search for Everything"
+		],
+		"rigtigt": 0,
+		"forklaring": "Born and Raised udkom i 2012."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Paradise Valley fra 2013 er opkaldt efter et område i hvilken delstat?",
+		"svar": [
+			"Montana",
+			"Colorado",
+			"Tennessee"
+		],
+		"rigtigt": 0,
+		"forklaring": "Paradise Valley ligger i Montana, hvor John Mayer har boet."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvem synger duet med John Mayer på Who You Love?",
+		"svar": [
+			"Katy Perry",
+			"Norah Jones",
+			"Adele"
+		],
+		"rigtigt": 0,
+		"forklaring": "Katy Perry synger med på Who You Love fra Paradise Valley."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket band har John Mayer spillet i sammen med tidligere medlemmer af Grateful Dead?",
+		"svar": [
+			"Dead & Company",
+			"The Dead Weather",
+			"Phish"
+		],
+		"rigtigt": 0,
+		"forklaring": "Dead & Company blev dannet i 2015."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket album udgav John Mayer i 2017?",
+		"svar": [
+			"The Search for Everything",
+			"Battle Studies",
+			"Room for Squares"
+		],
+		"rigtigt": 0,
+		"forklaring": "The Search for Everything udkom i 2017."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket guitarmærke står bag John Mayers signaturmodel Silver Sky?",
+		"svar": [
+			"Gibson",
+			"PRS",
+			"Ibanez"
+		],
+		"rigtigt": 1,
+		"forklaring": "PRS Silver Sky blev lanceret i 2018."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvad hedder John Mayers album fra 2021 med tydelig 80'er-lyd?",
+		"svar": [
+			"Sob Rock",
+			"Soft Rock",
+			"Yacht Rock"
+		],
+		"rigtigt": 0,
+		"forklaring": "Sob Rock udkom i 2021."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvor mange Grammy-priser har John Mayer vundet?",
+		"svar": [
+			"3",
+			"7",
+			"12"
+		],
+		"rigtigt": 1,
+		"forklaring": "Han har vundet 7 Grammy-priser."
+	}
+]

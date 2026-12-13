@@ -1,3 +1,7 @@
-# Kopiér til .dev.vars for at slå testtilstand til lokalt.
-# Brug derefter fx http://localhost:8787/?testdato=2026-12-20&noegle=lokal-test
+# Kopiér til .dev.vars for at køre lokalt. Filen .dev.vars lægges ikke i git.
+# På Cloudflare sættes de samme navne som hemmeligheder, med andre værdier.
+SESSION_NOEGLE=lokal-signeringsnoegle-skift-mig
+KODE_MALTHE=1111
+KODE_EMIL=2222
+# Testtilstand: http://localhost:8787/?testdato=2026-12-20&noegle=lokal-test
 TEST_NOEGLE=lokal-test

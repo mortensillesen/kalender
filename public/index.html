@@ -8,12 +8,27 @@
 </head>
 <body>
 <header>
-	<h1>Julekalender <span id="aar"></span></h1>
+	<h1 id="overskrift">Julekalender</h1>
 	<p id="undertitel">Henter kalenderen …</p>
 </header>
 
-<main class="ramme">
-	<div class="plade" id="plade"></div>
+<main>
+	<form class="login" id="login" hidden>
+		<fieldset>
+			<legend>Hvem er du?</legend>
+			<label class="navn"><input type="radio" name="navn" value="malthe" required><span>Malthe</span></label>
+			<label class="navn"><input type="radio" name="navn" value="emil" required><span>Emil</span></label>
+		</fieldset>
+		<label for="kode">Din kode</label>
+		<input id="kode" name="kode" type="password" autocomplete="current-password" required>
+		<p class="loginfejl" id="loginfejl" role="alert"></p>
+		<button class="knap">Åbn min kalender</button>
+	</form>
+
+	<div class="ramme" id="ramme" hidden>
+		<div class="plade" id="plade"></div>
+		<p class="bund"><button class="logud" id="logud" type="button">Log ud</button></p>
+	</div>
 </main>
 
 <p class="besked" id="besked" role="status" aria-live="polite"></p>

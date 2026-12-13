@@ -186,6 +186,72 @@ dialog h2 { margin: 8px 0 12px; font-weight: normal; font-size: 1.5rem; }
 }
 .luk:focus-visible { outline: 3px solid var(--guld); outline-offset: 2px; }
 
+[hidden] { display: none !important; }
+
+/* Login */
+.login {
+	max-width: 380px;
+	margin: 30px auto;
+	padding: 26px;
+	background: var(--papir);
+	color: var(--blaek);
+	border-radius: 10px;
+	box-shadow: 0 0 0 5px var(--roed), 0 18px 50px rgba(0, 0, 0, 0.5);
+	display: grid;
+	gap: 12px;
+	font-size: 1.1rem;
+}
+.login fieldset { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.login legend { padding: 0; margin-bottom: 8px; }
+.navn { position: relative; }
+.navn input { position: absolute; opacity: 0; inset: 0; }
+.navn span {
+	display: block;
+	padding: 14px 8px;
+	text-align: center;
+	font-size: 1.3rem;
+	border: 2px solid var(--groen);
+	border-radius: 8px;
+	cursor: pointer;
+}
+.navn input:checked + span { background: var(--groen); color: var(--papir); }
+.navn input:focus-visible + span { outline: 3px solid var(--guld); outline-offset: 2px; }
+.login input[type="password"] { font: inherit; padding: 10px 12px; border: 2px solid var(--groen); border-radius: 8px; background: #fff; }
+.login input[type="password"]:focus-visible { outline: 3px solid var(--guld); outline-offset: 1px; }
+.loginfejl { margin: 0; min-height: 1.4em; color: var(--roed); font-weight: bold; }
+.knap {
+	padding: 12px;
+	font: inherit;
+	border: 0;
+	border-radius: 999px;
+	background: var(--roed);
+	color: #fff;
+	cursor: pointer;
+}
+.knap:focus-visible { outline: 3px solid var(--guld); outline-offset: 2px; }
+.bund { text-align: center; margin: 22px 0 0; }
+.logud { font: inherit; background: none; border: 0; color: var(--papir); text-decoration: underline; cursor: pointer; opacity: 0.85; }
+.logud:focus-visible { outline: 3px solid var(--guld); outline-offset: 3px; }
+
+/* Quiz */
+.quiz-spoergsmaal { margin: 0 0 14px; font-size: 1.2rem; }
+.quiz-svar { display: grid; gap: 8px; }
+.quiz-svar button {
+	font: inherit;
+	padding: 11px 14px;
+	border: 2px solid var(--groen);
+	border-radius: 8px;
+	background: #fff;
+	color: var(--blaek);
+	cursor: pointer;
+}
+.quiz-svar button:focus-visible { outline: 3px solid var(--guld); outline-offset: 2px; }
+.quiz-svar button:disabled { cursor: default; opacity: 0.75; }
+.quiz-svar button.rigtig { background: #1f7a4d; border-color: #1f7a4d; color: #fff; opacity: 1; }
+.quiz-svar button.forkert { background: var(--roed); border-color: var(--roed); color: #fff; opacity: 1; }
+.quiz-resultat { margin: 14px 0 0; font-weight: bold; min-height: 1.5em; }
+.quiz-forklaring { margin: 4px 0 0; }
+
 @media (max-width: 640px) {
 	:root { --kolonner: 4; --mellemrum: 7px; --kant: 9px; --raekkeforhold: 0.92; }
 	.plade {

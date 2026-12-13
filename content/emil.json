@@ -1,0 +1,266 @@
+[
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket år blev Superligaen spillet for første gang?",
+		"svar": [
+			"1985",
+			"1991",
+			"1996"
+		],
+		"rigtigt": 1,
+		"forklaring": "Superligaen blev etableret i 1991."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvad hedder Liverpools hjemmebane?",
+		"svar": [
+			"Anfield",
+			"Old Trafford",
+			"Goodison Park"
+		],
+		"rigtigt": 0,
+		"forklaring": "Liverpool spiller på Anfield."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket år vandt Danmark EM i fodbold?",
+		"svar": [
+			"1984",
+			"1992",
+			"1998"
+		],
+		"rigtigt": 1,
+		"forklaring": "Danmark vandt EM i Sverige i 1992."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken klub har vundet Champions League og Mesterholdenes Europa Cup flest gange?",
+		"svar": [
+			"AC Milan",
+			"Real Madrid",
+			"Bayern München"
+		],
+		"rigtigt": 1,
+		"forklaring": "Real Madrid har flest titler."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken klub vandt det første Superliga-mesterskab i 1991?",
+		"svar": [
+			"Brøndby IF",
+			"Lyngby",
+			"AGF"
+		],
+		"rigtigt": 0,
+		"forklaring": "Brøndby IF vandt den første Superliga-sæson i 1991."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvad hedder Liverpools klubsang?",
+		"svar": [
+			"You'll Never Walk Alone",
+			"Blue Moon",
+			"Glory Glory"
+		],
+		"rigtigt": 0,
+		"forklaring": "You'll Never Walk Alone synges før hver hjemmekamp."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvem slog Danmark i EM-finalen i 1992?",
+		"svar": [
+			"Holland",
+			"Tyskland",
+			"Sverige"
+		],
+		"rigtigt": 1,
+		"forklaring": "Danmark vandt finalen 2-0 over Tyskland."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "I hvilken by vandt Liverpool Champions League-finalen i 2005 efter at have været bagud 0-3?",
+		"svar": [
+			"Istanbul",
+			"Athen",
+			"Rom"
+		],
+		"rigtigt": 0,
+		"forklaring": "Finalen mod AC Milan i Istanbul endte 3-3, og Liverpool vandt efter straffesparkskonkurrence."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken klub har vundet flest danske mesterskaber?",
+		"svar": [
+			"Brøndby IF",
+			"F.C. København",
+			"AGF"
+		],
+		"rigtigt": 1,
+		"forklaring": "F.C. København har vundet flest mesterskaber."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvor mange gange har Liverpool vundet Champions League eller Mesterholdenes Europa Cup?",
+		"svar": [
+			"4",
+			"6",
+			"8"
+		],
+		"rigtigt": 1,
+		"forklaring": "Liverpool har vundet turneringen 6 gange, senest i 2019."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvem scorede Danmarks mål i EM-finalen i 1992?",
+		"svar": [
+			"Brian Laudrup og Flemming Povlsen",
+			"John Jensen og Kim Vilfort",
+			"Henrik Larsen og Lars Elstrup"
+		],
+		"rigtigt": 1,
+		"forklaring": "John Jensen og Kim Vilfort scorede i 2-0-sejren."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilket år skiftede Mesterholdenes Europa Cup navn til Champions League?",
+		"svar": [
+			"1986",
+			"1992",
+			"1999"
+		],
+		"rigtigt": 1,
+		"forklaring": "Turneringen fik navnet Champions League i 1992."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken klub blev overraskende dansk mester i 2012?",
+		"svar": [
+			"FC Nordsjælland",
+			"Randers FC",
+			"SønderjyskE"
+		],
+		"rigtigt": 0,
+		"forklaring": "FC Nordsjælland vandt sit første mesterskab i 2012."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvem er Liverpools mest scorende spiller gennem tiderne?",
+		"svar": [
+			"Mohamed Salah",
+			"Ian Rush",
+			"Steven Gerrard"
+		],
+		"rigtigt": 1,
+		"forklaring": "Ian Rush scorede 346 mål for Liverpool."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvem var landstræner, da Danmark vandt EM i 1992?",
+		"svar": [
+			"Sepp Piontek",
+			"Richard Møller Nielsen",
+			"Morten Olsen"
+		],
+		"rigtigt": 1,
+		"forklaring": "Richard Møller Nielsen var landstræner fra 1990 til 1996."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken dansk klub var den første til at spille i Champions League-gruppespillet?",
+		"svar": [
+			"AaB",
+			"Brøndby IF",
+			"F.C. København"
+		],
+		"rigtigt": 0,
+		"forklaring": "AaB spillede i gruppespillet i 1995."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken klub spiller sine hjemmekampe på MCH Arena?",
+		"svar": [
+			"FC Midtjylland",
+			"Viborg FF",
+			"Silkeborg IF"
+		],
+		"rigtigt": 0,
+		"forklaring": "MCH Arena i Herning er FC Midtjyllands hjemmebane."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken dansk forsvarsspiller spillede for Liverpool fra 2006 til 2014?",
+		"svar": [
+			"Simon Kjær",
+			"Daniel Agger",
+			"Martin Laursen"
+		],
+		"rigtigt": 1,
+		"forklaring": "Daniel Agger kom til Liverpool fra Brøndby i 2006."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvem slog Danmark ud i kvartfinalen ved VM i 1998?",
+		"svar": [
+			"Brasilien",
+			"Frankrig",
+			"Nigeria"
+		],
+		"rigtigt": 0,
+		"forklaring": "Danmark tabte 2-3 til Brasilien i kvartfinalen."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken spiller har scoret flest mål i Champions League gennem tiderne?",
+		"svar": [
+			"Lionel Messi",
+			"Cristiano Ronaldo",
+			"Robert Lewandowski"
+		],
+		"rigtigt": 1,
+		"forklaring": "Cristiano Ronaldo har scoret flest mål i turneringen."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken klub blev overraskende dansk mester i 2000?",
+		"svar": [
+			"Herfølge",
+			"Silkeborg IF",
+			"Vejle"
+		],
+		"rigtigt": 0,
+		"forklaring": "Herfølge Boldklub vandt mesterskabet i 2000."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken træner førte Liverpool til klubbens første mesterskab i 30 år i 2020?",
+		"svar": [
+			"Rafael Benítez",
+			"Jürgen Klopp",
+			"Brendan Rodgers"
+		],
+		"rigtigt": 1,
+		"forklaring": "Jürgen Klopp vandt Premier League med Liverpool i 2020."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilke to spillere deler rekorden for flest mål på det danske herrelandshold med 52 mål hver?",
+		"svar": [
+			"Poul 'Tist' Nielsen og Jon Dahl Tomasson",
+			"Michael Laudrup og Preben Elkjær",
+			"Christian Eriksen og Nicklas Bendtner"
+		],
+		"rigtigt": 0,
+		"forklaring": "Poul 'Tist' Nielsen og Jon Dahl Tomasson har begge scoret 52 landskampsmål."
+	},
+	{
+		"type": "quiz",
+		"spoergsmaal": "Hvilken dansk målmand vandt Champions League med Manchester United i 1999?",
+		"svar": [
+			"Peter Schmeichel",
+			"Thomas Sørensen",
+			"Kasper Schmeichel"
+		],
+		"rigtigt": 0,
+		"forklaring": "Peter Schmeichel var anfører i finalen mod Bayern München i 1999."
+	}
+]
