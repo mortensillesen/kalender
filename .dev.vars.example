@@ -1,0 +1,3 @@
+# Kopiér til .dev.vars for at slå testtilstand til lokalt.
+# Brug derefter fx http://localhost:8787/?testdato=2026-12-20&noegle=lokal-test
+TEST_NOEGLE=lokal-test

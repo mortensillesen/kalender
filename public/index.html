@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julekalender</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+	<h1>Julekalender <span id="aar"></span></h1>
+	<p id="undertitel">Henter kalenderen …</p>
+</header>
+
+<main class="ramme">
+	<div class="plade" id="plade"></div>
+</main>
+
+<p class="besked" id="besked" role="status" aria-live="polite"></p>
+
+<dialog id="indhold" aria-labelledby="indhold-titel">
+	<p class="dialog-nummer" id="indhold-nummer"></p>
+	<h2 id="indhold-titel"></h2>
+	<div id="indhold-krop"></div>
+	<form method="dialog"><button class="luk">Luk</button></form>
+</dialog>
+
+<script src="/app.js" type="module"></script>
+</body>
+</html>

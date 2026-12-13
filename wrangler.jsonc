@@ -1,0 +1,16 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "kalender",
+	"main": "src/worker.js",
+	"compatibility_date": "2026-11-13",
+	"assets": {
+		"directory": "./public",
+		"binding": "ASSETS",
+		// Kun /api/* rammer Worker-koden. Alt andet er gratis statiske filer.
+		"run_worker_first": ["/api/*"]
+	},
+	"vars": {
+		// Kalenderens år. Låge N åbner den N. december dette år, dansk tid.
+		"AAR": "2026"
+	}
+}
